@@ -1,0 +1,437 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1020;
+    color: #fff;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+
+header {
+    background: #11182b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a855f7;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #9333ea;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7e22ce;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #a855f7;
+    margin-left: 10px;
+}
+
+/* HOMEPAGE HERO */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background:
+    linear-gradient(rgba(5,10,25,0.82), rgba(5,10,25,0.9)),
+    url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600')
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #c084fc;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #c084fc;
+}
+
+.hero p {
+    color: #ddd;
+    margin-bottom: 10px;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    text-align: center;
+    padding: 55px 20px;
+    background: #11182b;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.countdown div {
+    background: #202b44;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 100px;
+}
+
+.countdown h2 {
+    font-size: 30px;
+    color: #c084fc;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #151f35;
+    border: 1px solid #293550;
+    padding: 28px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #c084fc;
+}
+
+.card p {
+    color: #c3c9d5;
+    margin-bottom: 10px;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+    text-align: center;
+    padding: 60px 20px;
+    background: #171f36;
+}
+
+.announcement p {
+    color: #ccc;
+    margin-top: 12px;
+}
+
+/* PAGE HEADER */
+
+.page-header {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #35105c, #172c55);
+}
+
+.page-header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+/* EVENT FILTERS */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    background: #202b44;
+    color: white;
+    border: 1px solid #394765;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #9333ea;
+}
+
+/* REGISTRATION AND CONTACT FORM */
+
+.form-section {
+    max-width: 750px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+.form-box {
+    background: #151f35;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #293550;
+}
+
+.form-box h2 {
+    margin-bottom: 20px;
+}
+
+.form-box label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #ddd;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 13px;
+    border-radius: 6px;
+    border: 1px solid #394765;
+    background: #0b1020;
+    color: white;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+    border-color: #a855f7;
+}
+
+.form-box button {
+    width: 100%;
+}
+
+#registrationMessage,
+#contactResponse {
+    margin-top: 15px;
+    color: #4ade80;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+/* CONTACT */
+
+.form-box hr {
+    border: 1px solid #293550;
+    margin: 20px 0;
+}
+
+.form-box > p {
+    margin: 10px 0;
+    color: #ccc;
+}
+
+/* FOOTER */
+
+footer {
+    background: #070b16;
+    text-align: center;
+    padding: 22px;
+    color: #aaa;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #11182b;
+        padding: 20px;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .btn-outline {
+        margin-left: 0;
+    }
+
+    .countdown {
+        gap: 10px;
+    }
+
+    .countdown div {
+        min-width: 75px;
+        padding: 12px;
+    }
+
+    .form-box {
+        padding: 22px;
+    }
+}

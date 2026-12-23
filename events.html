@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | ABES UTSAV</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">ABES <span>UTSAV</span></a>
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-header">
+    <h1>Explore Our Events</h1>
+    <p>Discover your passion and participate!</p>
+</section>
+
+<section class="section">
+    <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="technical">Technical</button>
+        <button class="filter-btn" data-category="cultural">Cultural</button>
+        <button class="filter-btn" data-category="sports">Sports</button>
+    </div>
+
+    <div class="cards" id="eventContainer">
+
+        <div class="card event-card" data-category="technical">
+            <div class="card-icon">💻</div>
+            <h3>Code Clash</h3>
+            <p>Test your programming and problem-solving skills.</p>
+            <p><strong>Date:</strong> 15 February 2027</p>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+        <div class="card event-card" data-category="technical">
+            <div class="card-icon">🤖</div>
+            <h3>Robo Wars</h3>
+            <p>Show your robotics and engineering skills.</p>
+            <p><strong>Date:</strong> 15 February 2027</p>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+        <div class="card event-card" data-category="cultural">
+            <div class="card-icon">💃</div>
+            <h3>Dance Battle</h3>
+            <p>Show your best dance moves on stage.</p>
+            <p><strong>Date:</strong> 16 February 2027</p>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+        <div class="card event-card" data-category="cultural">
+            <div class="card-icon">🎤</div>
+            <h3>Singing Star</h3>
+            <p>Showcase your singing talent.</p>
+            <p><strong>Date:</strong> 16 February 2027</p>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+        <div class="card event-card" data-category="sports">
+            <div class="card-icon">🏏</div>
+            <h3>Cricket Cup</h3>
+            <p>Compete with other teams and win the trophy.</p>
+            <p><strong>Date:</strong> 17 February 2027</p>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+        <div class="card event-card" data-category="sports">
+            <div class="card-icon">🏸</div>
+            <h3>Badminton</h3>
+            <p>Challenge your opponents on the court.</p>
+            <p><strong>Date:</strong> 17 February 2027</p>
+            <a href="register.html" class="btn">Register</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2027 ABES UTSAV | All Rights Reserved</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
